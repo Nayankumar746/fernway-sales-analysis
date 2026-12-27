@@ -6,27 +6,24 @@
 
 Sales export from the old system. Can you tell me which regions and products are slipping? 
 
-## The data 
+## The dataset
 
-- <a href="C:\Users\nayan\Downloads\fernway-sales-messy.csv"</a>
+- <a href="C:\Users\nayan\Downloads\fernway-sales-messy.csv">fernway-sales-messy</a>
   
 
 ## Data Cleaning Steps
 
-I kept the `raw` sheet untouched and did all the cleaning in a copy named `clean`, using helper columns J to Q.
-
 | Problem | The fix |
 |---|---|
 | **Duplicates** | Selected all columns → Data → Remove Duplicates. Removed **12** duplicate rows, leaving **800** orders. |
-| **Mixed date formats** | Imported `order_date` as text and converted all formats into real dates in `clean_date` (J) using the formula below. |
-| **Text prices** | **35** prices had a `$` sign. Created `clean_price` (K): `=VALUE(SUBSTITUTE(TRIM(H2),"$",""))` |
+| **Mixed date formats** | Imported `order_date` as text and converted all formats into real dates using the formula below. |
+| **Text prices** | **35** prices had a `$` sign.  `=VALUE(SUBSTITUTE(TRIM(H2),"$",""))` |
 | **Blank quantity** | Filled **13** blanks with 1, based on the business rule. |
-| **Quantity written as words** | Replaced "one" with 1 (**7** rows) and "two" with 2 (**2** rows). Created `clean_qty` (L): `=IF(G2="",1,VALUE(G2))` |
-| **Category casing and spaces** | Created `clean_category` (M): `=PROPER(TRIM(E2))` |
-| **Region casing and blanks** | Labelled **21** blank regions as "Unknown". Created `clean_region` (N): `=IF(TRIM(D2)="","Unknown",PROPER(TRIM(D2)))` |
-| **Product spaces** | Removed extra spaces from **29** values in `clean_product` (O): `=TRIM(F2)` |
-| **Revenue** | Created `revenue` (P), quantity times price: `=L2*K2` |
-| **Fiscal quarter** | The financial year starts in July. Created `fy_quarter` (Q): `="Q"&(INT(MOD(MONTH(J2)-7,12)/3)+1)` |
+| **Quantity written as words** | Replaced "one" with 1 (**7** rows) and "two" with 2 (**2** rows). Using Find $ Replace |
+| **Category casing and spaces** |  `=PROPER(TRIM(E2))` |
+| **Region blanks** | Labelled **21** blank regions as "Unknown". Using Find $ Replace|
+| **Product spaces** | Removed extra spaces from **29** values in `clean_product` (F): `=TRIM(F2)` |
+| **Revenue** | Created `revenue` (P), quantity times price: `=G2*H2` |
 
 ### Date conversion formula
 
@@ -47,8 +44,6 @@ I kept the `raw` sheet untouched and did all the cleaning in a copy named `clean
 - **Unknown Region:** Kept as `Unknown` rather than assigning an unverified region.
 - **Revenue calculation:** Quantity × Unit Price.
 - Missing quantities affect the estimated revenue by $655 under the assumption that each missing quantity represents one unit.
-
-These assumptions should be reviewed before using the figures for actual business decisions.
 
 ## The findings
 

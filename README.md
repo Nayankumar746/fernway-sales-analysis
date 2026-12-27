@@ -9,21 +9,37 @@ Sales export from the old system. Can you tell me which regions and products are
 ## The data 
 
 - <a href="C:\Users\nayan\Downloads\fernway-sales-messy.csv"</a>
+  
 
 ## Data Cleaning Steps
 
-| # | Issue | Fix | Records affected |
-|---|---|---|---|
-| 1 | Duplicate rows | Removed (812 → 800 rows) | 12 |
-| 2 | Mixed date formats | Imported as text, converted with an Excel formula | `order_date` column |
-| 3 | Blank quantity | Filled with 1 (business rule) | 13 |
-| 4 | Quantity written as words | Replaced "one" with 1 and "two" with 2 | 7 and 2 |
-| 5 | Blank region | Labelled "Unknown" | 21 |
-| 6 | Inconsistent region casing | `PROPER(TRIM())` | 33 |
-| 7 | Inconsistent category casing | `PROPER(TRIM())` | 101 |
-| 8 | Extra spaces in category | `TRIM()` | 21 |
-| 9 | Extra spaces in product | `TRIM()` | 29 |
-| 10 | Prices stored as text with `$` | Removed `$` using Find and Replace | 35 |
+I kept the `raw` sheet untouched and did all the cleaning in a copy named `clean`, using helper columns J to Q.
+
+| Problem | The fix |
+|---|---|
+| **Duplicates** | Selected all columns → Data → Remove Duplicates. Removed **12** duplicate rows, leaving **800** orders. |
+| **Mixed date formats** | Imported `order_date` as text and converted all formats into real dates in `clean_date` (J) using the formula below. |
+| **Text prices** | **35** prices had a `$` sign. Created `clean_price` (K): `=VALUE(SUBSTITUTE(TRIM(H2),"$",""))` |
+| **Blank quantity** | Filled **13** blanks with 1, based on the business rule. |
+| **Quantity written as words** | Replaced "one" with 1 (**7** rows) and "two" with 2 (**2** rows). Created `clean_qty` (L): `=IF(G2="",1,VALUE(G2))` |
+| **Category casing and spaces** | Created `clean_category` (M): `=PROPER(TRIM(E2))` |
+| **Region casing and blanks** | Labelled **21** blank regions as "Unknown". Created `clean_region` (N): `=IF(TRIM(D2)="","Unknown",PROPER(TRIM(D2)))` |
+| **Product spaces** | Removed extra spaces from **29** values in `clean_product` (O): `=TRIM(F2)` |
+| **Revenue** | Created `revenue` (P), quantity times price: `=L2*K2` |
+| **Fiscal quarter** | The financial year starts in July. Created `fy_quarter` (Q): `="Q"&(INT(MOD(MONTH(J2)-7,12)/3)+1)` |
+
+### Date conversion formula
+
+```
+=LET(t,TRIM(B2),
+ IF(ISNUMBER(FIND("/",t)),
+   DATE(RIGHT(t,4), LEFT(t,FIND("/",t)-1),
+        MID(t,FIND("/",t)+1,FIND("/",t,FIND("/",t)+1)-FIND("/",t)-1)),
+ IF(ISNUMBER(FIND("-",t)),
+   DATE(LEFT(t,4), MID(t,6,2), RIGHT(t,2)),
+   DATE(RIGHT(t,4), (SEARCH(LEFT(t,3),"JanFebMarAprMayJunJulAugSepOctNovDec")+2)/3,
+        MID(t,5,FIND(",",t)-5)))))
+```
 
 ## The assumptions
 

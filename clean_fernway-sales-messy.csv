@@ -1,0 +1,801 @@
+order_id,order_date,customer_name,region,category,product,quantity,unit_price,sales_channel
+FW-10803,20-10-2025,Ethan Nguyen,South,Home,Wall Shelf Set,2,42,Marketplace
+FW-11093,19-02-2026,Tara Davis,South,Kitchen,Electric Kettle,3,52,Social
+FW-11144,18-05-2026,Ken Campbell,East,Electronics,Laptop Stand Aluminum,4,42,Website
+FW-11001,03-01-2026,Chloe Wilson,West,Kitchen,Spice Rack Carousel,1,33,Website
+FW-10629,08-07-2025,Maria Baker,South,Electronics,Noise-Isolating Earbuds,2,45,Website
+FW-10874,23-10-2025,Sofia Anderson,South,Office,Standing Desk Riser,1,89,Website
+FW-11265,17-04-2026,Ken Lee,South,Kitchen,Cast Iron Skillet 12in,2,44,Social
+FW-11165,04-04-2026,Priya Garcia,East,Electronics,Webcam 1080p,2,59,Website
+FW-10713,20-12-2025,Maria Taylor,West,Electronics,Wireless Charging Pad,1,29,Marketplace
+FW-10530,18-09-2025,Hannah Garcia,Midwest,Kitchen,Knife Block Set,2,95,Website
+FW-10965,07-02-2026,Sofia Baker,West,Home,Wall Shelf Set,1,42,Marketplace
+FW-10618,30-09-2025,Wei Anderson,East,Electronics,Cable Management Kit,3,18,Social
+FW-10973,19-01-2026,Ethan Baker,East,Home,Storage Ottoman,3,89,Website
+FW-10551,12-08-2025,Wei Baker,East,Office,Monitor Arm,3,45,Website
+FW-11046,12-03-2026,Amy Walker,Midwest,Kitchen,Spice Rack Carousel,2,33,Website
+FW-10535,03-09-2025,Daniel Anderson,East,Home,Scented Candle Trio,2,28,Marketplace
+FW-11207,16-06-2026,Wei Adams,Unknown,Electronics,Noise-Isolating Earbuds,1,45,Website
+FW-11268,15-05-2026,Emily White,South,Kitchen,Spice Rack Carousel,1,33,Website
+FW-11267,20-06-2026,Miguel Martinez,South,Home,Area Rug 5x7,1,149,Website
+FW-11111,19-06-2026,Emily Taylor,West,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-10657,19-09-2025,Nina Martinez,West,Electronics,Wireless Charging Pad,2,29,Website
+FW-11169,19-04-2026,Lily Chen,South,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-10922,01-03-2026,Luis Green,Midwest,Home,Scented Candle Trio,1,28,Website
+FW-10661,04-09-2025,Jack Davis,West,Home,Scented Candle Trio,2,28,Website
+FW-11000,09-01-2026,Daniel Moore,West,Electronics,Bluetooth Speaker Mini,2,39,Website
+FW-11233,08-04-2026,Chloe Johnson,East,Kitchen,Glass Storage 10-Piece,1,38,Social
+FW-11017,01-12-2026,Aisha Wright,Midwest,Electronics,Noise-Isolating Earbuds,3,45,Marketplace
+FW-10822,30-10-2025,Emily Jackson,West,Electronics,Cable Management Kit,2,18,Social
+FW-10591,23-07-2025,Dana Wright,East,Office,Filing Cabinet,1,129,Social
+FW-10542,06-09-2025,Lily Wright,East,Kitchen,Glass Storage 10-Piece,1,38,Marketplace
+FW-10771,26-11-2025,Tara Davis,Midwest,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-11243,20-05-2026,Omar Patel,South,Electronics,Webcam 1080p,2,59,Website
+FW-10563,05-09-2025,Tara Adams,East,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-11183,02-04-2026,Omar Moore,West,Electronics,Noise-Isolating Earbuds,2,45,Social
+FW-10593,08-05-2025,Rosa Johnson,West,Office,Desk Organizer Set,2,24,Website
+FW-11271,05-11-2026,Andre Moore,West,Home,Wall Shelf Set,1,42,Website
+FW-10813,23-10-2025,Ken Jackson,Midwest,Office,LED Desk Lamp,2,32,Marketplace
+FW-10608,10-07-2025,Ethan Campbell,East,Office,Whiteboard 36in,1,55,Social
+FW-11171,24-05-2026,Victor Clark,Midwest,Kitchen,Cast Iron Skillet 12in,1,44,Marketplace
+FW-10890,21-12-2025,Andre Nguyen,Midwest,Home,Ceramic Table Lamp,3,48,Website
+FW-11256,30-05-2026,Nina Walker,East,Office,Ergonomic Desk Chair,1,179,Marketplace
+FW-10891,11-05-2025,Andre Chen,East,Electronics,Noise-Isolating Earbuds,1,45,Website
+FW-11023,22-01-2026,Hannah Nguyen,Midwest,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10903,31-01-2026,Tara Smith,South,Electronics,Noise-Isolating Earbuds,2,45,Marketplace
+FW-11026,07-02-2026,Luis Harris,Midwest,Office,Whiteboard 36in,2,55,Website
+FW-11052,07-02-2026,Victor Young,West,Home,Scented Candle Trio,3,28,Social
+FW-10861,03-12-2025,Emily Scott,Midwest,Home,Area Rug 5x7,3,149,Marketplace
+FW-11215,09-05-2026,Chloe Brown,Midwest,Electronics,Wireless Charging Pad,1,29,Marketplace
+FW-10670,07-08-2025,Andre Wright,West,Home,Throw Blanket,2,35,Social
+FW-11254,27-05-2026,Hannah Taylor,East,Kitchen,Spice Rack Carousel,3,33,Website
+FW-11089,03-10-2026,Wei Smith,West,Home,Wall Shelf Set,1,42,Website
+FW-11141,20-04-2026,Hannah Nguyen,West,Kitchen,Cast Iron Skillet 12in,4,44,Website
+FW-10509,11-09-2025,Daniel Wright,South,Office,LED Desk Lamp,2,32,Marketplace
+FW-10840,12-12-2025,Priya Rivera,West,Office,LED Desk Lamp,1,32,Website
+FW-11195,30-04-2026,Omar Young,Unknown,Kitchen,Spice Rack Carousel,2,33,Website
+FW-10758,18-12-2025,Lily Jackson,South,Office,LED Desk Lamp,3,32,Marketplace
+FW-11220,22-06-2026,Aisha Lee,East,Kitchen,French Press 34oz,1,36,Website
+FW-11063,22-02-2026,Grace Lee,East,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10963,01-07-2026,Sofia Walker,West,Electronics,Cable Management Kit,2,18,Marketplace
+FW-11229,18-06-2026,Raj Harris,Midwest,Office,Whiteboard 36in,1,55,Website
+FW-10832,24-10-2025,Amy Clark,Midwest,Electronics,Smart Plug 4-Pack,3,34,Marketplace
+FW-10765,02-10-2025,Carlos Wilson,South,Office,Desk Organizer Set,1,24,Marketplace
+FW-10703,15-12-2025,Amy Wright,West,Office,LED Desk Lamp,1,32,Website
+FW-10827,04-11-2025,James Martinez,West,Home,Area Rug 5x7,2,149,Website
+FW-10505,31-07-2025,Tara Campbell,East,Electronics,Webcam 1080p,2,59,Website
+FW-10533,07-04-2025,Ethan Harris,West,Electronics,Wireless Charging Pad,1,29,Website
+FW-10857,10-11-2025,Jack Martinez,South,Office,Standing Desk Riser,1,89,Website
+FW-10646,05-07-2025,Ethan Campbell,West,Electronics,Webcam 1080p,2,59,Marketplace
+FW-10656,28-08-2025,Tara King,Midwest,Office,Keyboard Wrist Rest,3,15,Website
+FW-11031,29-03-2026,Ethan Campbell,East,Kitchen,Cold Brew Pitcher,4,31,Website
+FW-10700,22-07-2025,Raj Taylor,Midwest,Kitchen,Bamboo Cutting Board,1,27,Social
+FW-11044,24-03-2026,Maria King,Midwest,Home,Curtain Panel Pair,2,39,Website
+FW-10614,07-09-2025,Nina Smith,West,Office,Whiteboard 36in,1,55,Marketplace
+FW-10797,11-10-2025,Aisha Garcia,South,Kitchen,Glass Storage 10-Piece,1,38,Website
+FW-10622,14-09-2025,Priya Walker,East,Office,Desk Organizer Set,2,24,Social
+FW-10978,14-02-2026,Tara Young,South,Electronics,Laptop Stand Aluminum,1,42,Social
+FW-11287,26-06-2026,Lily Anderson,East,Kitchen,Knife Block Set,1,95,Website
+FW-11139,28-05-2026,Victor Johnson,East,Home,Curtain Panel Pair,2,39,Website
+FW-10961,26-02-2026,Grace King,South,Office,Monitor Arm,3,45,Marketplace
+FW-10672,24-09-2025,Nina Taylor,West,Home,Picture Frame Set,3,22,Marketplace
+FW-10854,12-03-2025,Amy Lee,Midwest,Office,LED Desk Lamp,1,32,Website
+FW-10789,09-11-2025,Luis Chen,East,Kitchen,Knife Block Set,2,95,Website
+FW-10617,08-02-2025,Sofia Garcia,East,Office,Desk Organizer Set,2,24,Marketplace
+FW-10720,24-12-2025,Raj White,West,Office,Whiteboard 36in,1,55,Website
+FW-10616,04-09-2025,Daniel Jackson,South,Office,Whiteboard 36in,2,55,Website
+FW-11198,28-05-2026,Nina Patel,Unknown,Home,Storage Ottoman,1,89,Website
+FW-10513,29-09-2025,Miguel Baker,East,Electronics,Cable Management Kit,2,18,Website
+FW-11114,18-05-2026,Ken Taylor,Midwest,Office,Desk Organizer Set,1,24,Marketplace
+FW-11206,27-05-2026,Wei Harris,East,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-10599,28-07-2025,Paul Young,Midwest,Electronics,USB-C Hub 7-Port,2,49,Marketplace
+FW-11290,01-04-2026,Nina Green,South,Electronics,Wireless Charging Pad,4,29,Website
+FW-11112,01-04-2026,Sofia White,West,Electronics,Noise-Isolating Earbuds,2,45,Marketplace
+FW-10741,11-12-2025,James Rivera,West,Electronics,Laptop Stand Aluminum,1,42,Marketplace
+FW-11221,05-06-2026,Miguel Chen,Midwest,Home,Wall Shelf Set,2,42,Website
+FW-10839,12-11-2025,Emily Taylor,South,Home,Curtain Panel Pair,2,39,Website
+FW-11117,26-05-2026,Rosa Lewis,West,Office,Filing Cabinet,2,129,Marketplace
+FW-10807,17-12-2025,Nina Davis,East,Home,Throw Blanket,1,35,Website
+FW-10897,12-09-2025,Sofia Scott,South,Office,Desk Organizer Set,1,24,Website
+FW-11194,15-06-2026,Victor Davis,South,Electronics,Bluetooth Speaker Mini,1,39,Social
+FW-10540,04-09-2025,Wei Green,South,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-10976,05-01-2026,Grace Scott,Midwest,Office,Whiteboard 36in,2,55,Marketplace
+FW-10842,16-11-2025,Emily Scott,South,Kitchen,Electric Kettle,3,52,Website
+FW-10602,07-08-2025,Amy Wright,South,Home,Scented Candle Trio,1,28,Social
+FW-10600,09-08-2025,Dana Johnson,South,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10777,12-12-2025,Dana Young,Midwest,Home,Curtain Panel Pair,1,39,Website
+FW-10710,14-12-2025,Grace Baker,Midwest,Home,Ceramic Table Lamp,1,48,Marketplace
+FW-11074,04-02-2026,Grace Rivera,Midwest,Office,Keyboard Wrist Rest,1,15,Website
+FW-10751,26-10-2025,Beth King,East,Electronics,Wireless Charging Pad,1,29,Social
+FW-10702,18-10-2025,Omar Taylor,East,Office,Standing Desk Riser,2,89,Marketplace
+FW-11166,04-05-2026,Tara Wright,East,Home,Wall Shelf Set,3,42,Website
+FW-10612,19-09-2025,Nina Moore,South,Office,Standing Desk Riser,1,89,Marketplace
+FW-11223,09-06-2026,Sam Jackson,West,Home,Throw Blanket,3,35,Website
+FW-11277,20-06-2026,Sam Adams,South,Electronics,USB-C Hub 7-Port,1,49,Marketplace
+FW-10958,23-02-2026,Paul Moore,Midwest,Home,Storage Ottoman,3,89,Website
+FW-11278,02-04-2026,Sofia Chen,Midwest,Electronics,Cable Management Kit,4,18,Marketplace
+FW-10728,03-11-2025,Daniel Scott,Midwest,Kitchen,French Press 34oz,1,36,Marketplace
+FW-11135,06-05-2026,Nina Green,West,Home,Throw Blanket,1,35,Website
+FW-11285,05-04-2026,Wei Clark,Midwest,Home,Area Rug 5x7,2,149,Social
+FW-10950,07-03-2026,Dana Martinez,East,Home,Throw Blanket,1,35,Website
+FW-11212,25-05-2026,Andre Moore,East,Electronics,Noise-Isolating Earbuds,2,45,Social
+FW-10942,18-01-2026,Wei Rivera,Midwest,Home,Picture Frame Set,2,22,Website
+FW-10645,01-09-2025,Victor Adams,South,Kitchen,Cold Brew Pitcher,1,31,Website
+FW-11037,23-01-2026,Amy Smith,East,Kitchen,Cold Brew Pitcher,2,31,Marketplace
+FW-10773,07-12-2025,Sofia Patel,Midwest,Office,Desk Organizer Set,1,24,Social
+FW-11182,04-02-2026,Aisha Patel,South,Kitchen,French Press 34oz,1,36,Website
+FW-10547,16-09-2025,Nina Taylor,East,Home,Storage Ottoman,1,89,Website
+FW-10750,15-12-2025,Aisha Baker,East,Kitchen,Cast Iron Skillet 12in,3,44,Website
+FW-10835,30-12-2025,Jack Anderson,Unknown,Electronics,Smart Plug 4-Pack,1,34,Website
+FW-10811,10-02-2025,Sam Harris,East,Office,Keyboard Wrist Rest,4,15,Marketplace
+FW-10947,10-02-2026,Amy Moore,East,Kitchen,Glass Storage 10-Piece,4,38,Website
+FW-10936,02-02-2026,Emily Nguyen,West,Office,Ergonomic Desk Chair,1,179,Marketplace
+FW-10795,30-10-2025,Tara King,Midwest,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-11007,04-03-2026,Hannah Taylor,Midwest,Electronics,Webcam 1080p,3,59,Marketplace
+FW-10980,13-01-2026,Grace Anderson,East,Office,Monitor Arm,1,45,Website
+FW-10570,05-08-2025,Dana Hall,Midwest,Home,Throw Blanket,3,35,Website
+FW-10783,20-11-2025,Chloe Scott,Midwest,Home,Wall Shelf Set,2,42,Website
+FW-11249,29-06-2026,Ken Green,Midwest,Home,Scented Candle Trio,1,28,Marketplace
+FW-11148,07-06-2026,Priya Johnson,Midwest,Kitchen,French Press 34oz,1,36,Social
+FW-11014,22-03-2026,Amy Scott,Unknown,Office,Keyboard Wrist Rest,2,15,Marketplace
+FW-10511,09-09-2025,Luis Chen,West,Office,Monitor Arm,1,45,Website
+FW-11186,04-07-2026,Jack Anderson,Midwest,Kitchen,Spice Rack Carousel,2,33,Marketplace
+FW-10826,14-10-2025,Nina Martinez,Midwest,Home,Scented Candle Trio,2,28,Marketplace
+FW-10836,17-12-2025,Amy Wright,Unknown,Kitchen,French Press 34oz,1,36,Website
+FW-10893,04-10-2025,Rosa King,Midwest,Home,Ceramic Table Lamp,2,48,Marketplace
+FW-10695,23-07-2025,James Hall,Midwest,Electronics,Noise-Isolating Earbuds,1,45,Marketplace
+FW-10780,11-01-2025,Hannah Green,East,Electronics,Bluetooth Speaker Mini,3,39,Marketplace
+FW-10740,06-10-2025,Nina Hall,South,Office,Standing Desk Riser,2,89,Social
+FW-11057,12-02-2026,Miguel Garcia,East,Electronics,Noise-Isolating Earbuds,2,45,Social
+FW-10995,31-03-2026,James Adams,Midwest,Home,Ceramic Table Lamp,1,48,Social
+FW-11106,04-03-2026,Rosa Campbell,Midwest,Kitchen,Cold Brew Pitcher,1,31,Website
+FW-10717,23-11-2025,Jack Baker,South,Kitchen,French Press 34oz,2,36,Marketplace
+FW-10706,10-07-2025,Hannah Campbell,Midwest,Electronics,Bluetooth Speaker Mini,1,39,Marketplace
+FW-11161,07-06-2026,Dana Campbell,West,Office,Whiteboard 36in,1,55,Website
+FW-11190,03-05-2026,Wei Rivera,South,Office,Filing Cabinet,2,129,Website
+FW-10705,28-12-2025,Andre Baker,South,Home,Wall Shelf Set,1,42,Website
+FW-11072,22-01-2026,Sam Rivera,West,Electronics,USB-C Hub 7-Port,2,49,Website
+FW-10619,08-11-2025,Aisha Green,South,Electronics,Webcam 1080p,4,59,Website
+FW-10584,19-07-2025,Aisha Baker,Midwest,Home,Area Rug 5x7,1,149,Social
+FW-11251,10-06-2026,Luis Campbell,Unknown,Office,Whiteboard 36in,1,55,Website
+FW-10956,07-01-2026,Miguel Rivera,Midwest,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-11170,24-04-2026,Dana Walker,East,Kitchen,Glass Storage 10-Piece,2,38,Marketplace
+FW-11299,06-01-2026,Sofia Johnson,East,Home,Picture Frame Set,1,22,Website
+FW-10543,30-09-2025,Miguel Hall,East,Kitchen,Bamboo Cutting Board,4,27,Social
+FW-10739,08-11-2025,Chloe Brown,South,Kitchen,Glass Storage 10-Piece,2,38,Social
+FW-10935,27-01-2026,Jack Hall,West,Kitchen,Spice Rack Carousel,1,33,Social
+FW-10859,20-12-2025,Rosa Adams,East,Home,Throw Blanket,1,35,Website
+FW-10683,18-09-2025,Wei Walker,South,Office,Keyboard Wrist Rest,1,15,Website
+FW-10560,27-08-2025,Amy Wright,East,Home,Scented Candle Trio,2,28,Website
+FW-10770,11-12-2025,Jack Campbell,East,Office,Whiteboard 36in,2,55,Website
+FW-10867,10-10-2025,Ethan Brown,South,Home,Area Rug 5x7,3,149,Marketplace
+FW-11130,04-06-2026,Lily Young,South,Home,Picture Frame Set,1,22,Website
+FW-10834,10-10-2025,Aisha White,East,Kitchen,French Press 34oz,1,36,Website
+FW-10525,24-09-2025,Ethan Martinez,West,Office,Ergonomic Desk Chair,1,179,Social
+FW-10869,21-10-2025,Lily Clark,Midwest,Office,Filing Cabinet,1,129,Website
+FW-10984,18-01-2026,Beth Harris,South,Kitchen,Spice Rack Carousel,1,33,Website
+FW-10851,23-11-2025,Grace Johnson,Midwest,Home,Storage Ottoman,2,89,Website
+FW-10971,20-03-2026,Emily Johnson,West,Home,Picture Frame Set,1,22,Social
+FW-11004,10-03-2026,Carlos Hall,South,Home,Wall Shelf Set,1,42,Website
+FW-11297,21-05-2026,Wei Hall,West,Electronics,Bluetooth Speaker Mini,1,39,Marketplace
+FW-11062,04-01-2026,Wei Green,Midwest,Electronics,Webcam 1080p,2,59,Website
+FW-10764,29-12-2025,Aisha Garcia,South,Electronics,Wireless Charging Pad,1,29,Website
+FW-11294,08-05-2026,Nina King,East,Office,Monitor Arm,3,45,Social
+FW-10598,14-07-2025,Grace Campbell,South,Electronics,Bluetooth Speaker Mini,3,39,Marketplace
+FW-10582,02-07-2025,Amy Campbell,South,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-11237,23-06-2026,Sofia Anderson,East,Electronics,Cable Management Kit,1,18,Website
+FW-11152,04-05-2026,Nina Smith,Midwest,Electronics,Wireless Charging Pad,1,29,Social
+FW-10926,06-02-2026,Nina King,East,Kitchen,Spice Rack Carousel,3,33,Marketplace
+FW-10883,10-05-2025,Priya Moore,South,Home,Scented Candle Trio,1,28,Website
+FW-11038,23-03-2026,Tara Harris,West,Kitchen,Glass Storage 10-Piece,1,38,Website
+FW-10665,27-07-2025,Amy Clark,West,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-11153,20-04-2026,Amy Jackson,Midwest,Office,Monitor Arm,1,45,Marketplace
+FW-10929,26-03-2026,Sam Garcia,Midwest,Home,Storage Ottoman,2,89,Website
+FW-10628,31-07-2025,Ethan Brown,East,Kitchen,Spice Rack Carousel,1,33,Marketplace
+FW-10660,09-09-2025,Luis White,South,Home,Wall Shelf Set,1,42,Website
+FW-10696,24-09-2025,Sam Taylor,South,Kitchen,Spice Rack Carousel,1,33,Website
+FW-10686,06-07-2025,Sofia Chen,East,Office,Keyboard Wrist Rest,1,15,Website
+FW-11061,09-01-2026,Tara White,South,Office,Desk Organizer Set,2,24,Social
+FW-11213,27-05-2026,Ken Harris,East,Office,Ergonomic Desk Chair,4,179,Marketplace
+FW-11176,28-06-2026,Lily Johnson,East,Electronics,Smart Plug 4-Pack,3,34,Website
+FW-11286,14-05-2026,Jack Lewis,East,Kitchen,Cold Brew Pitcher,3,31,Social
+FW-10990,01-02-2026,Jack Chen,West,Home,Picture Frame Set,2,22,Social
+FW-10595,18-09-2025,Ethan Scott,South,Electronics,Wireless Charging Pad,1,29,Website
+FW-10776,15-12-2025,Grace Davis,East,Kitchen,French Press 34oz,2,36,Website
+FW-10931,03-09-2026,Emily Young,Midwest,Kitchen,Cast Iron Skillet 12in,2,44,Marketplace
+FW-10754,11-10-2025,Lily Young,East,Office,LED Desk Lamp,2,32,Marketplace
+FW-10998,05-01-2026,Beth Baker,West,Office,Keyboard Wrist Rest,3,15,Social
+FW-10736,10-12-2025,Omar Garcia,South,Office,Filing Cabinet,3,129,Marketplace
+FW-10923,05-03-2026,Paul Nguyen,East,Office,Ergonomic Desk Chair,3,179,Marketplace
+FW-11178,13-05-2026,Sam Chen,South,Office,Filing Cabinet,1,129,Website
+FW-10927,01-02-2026,Daniel Campbell,South,Home,Curtain Panel Pair,1,39,Marketplace
+FW-10685,25-09-2025,Priya Brown,South,Office,LED Desk Lamp,1,32,Marketplace
+FW-10567,05-07-2025,Sam Moore,Midwest,Office,Filing Cabinet,2,129,Website
+FW-10907,05-01-2026,Ken Scott,East,Electronics,Webcam 1080p,3,59,Website
+FW-10767,25-12-2025,Sam White,Midwest,Home,Throw Blanket,4,35,Website
+FW-10819,17-10-2025,Sofia Patel,East,Home,Picture Frame Set,3,22,Website
+FW-11292,15-06-2026,Wei Baker,West,Office,Whiteboard 36in,2,55,Marketplace
+FW-10792,17-11-2025,James Davis,South,Home,Throw Blanket,1,35,Website
+FW-10911,17-01-2026,Daniel Johnson,South,Electronics,Noise-Isolating Earbuds,1,45,Social
+FW-10738,02-12-2025,Chloe Harris,Midwest,Kitchen,Cold Brew Pitcher,1,31,Marketplace
+FW-10678,25-09-2025,Lily Harris,West,Kitchen,Cold Brew Pitcher,2,31,Social
+FW-10644,04-07-2025,Rosa Anderson,South,Electronics,Bluetooth Speaker Mini,2,39,Marketplace
+FW-10654,07-07-2025,Dana Brown,West,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-10824,15-11-2025,Miguel Green,East,Electronics,Bluetooth Speaker Mini,2,39,Marketplace
+FW-10788,14-11-2025,Ken Lewis,South,Office,LED Desk Lamp,2,32,Social
+FW-11101,14-04-2026,Priya Taylor,South,Office,Filing Cabinet,2,129,Marketplace
+FW-11019,01-04-2026,Victor Davis,Midwest,Kitchen,Cold Brew Pitcher,2,31,Marketplace
+FW-10862,01-11-2025,Omar Walker,West,Electronics,Wireless Charging Pad,1,29,Website
+FW-10635,07-11-2025,Daniel Martinez,East,Electronics,Smart Plug 4-Pack,2,34,Marketplace
+FW-11084,14-01-2026,Priya Walker,East,Home,Ceramic Table Lamp,2,48,Social
+FW-11146,03-04-2026,Andre Jackson,Midwest,Home,Curtain Panel Pair,4,39,Social
+FW-10597,26-07-2025,Priya Chen,West,Kitchen,Cold Brew Pitcher,2,31,Website
+FW-10531,20-09-2025,Daniel Nguyen,South,Office,Filing Cabinet,2,129,Website
+FW-11100,31-01-2026,Tara Garcia,Midwest,Home,Ceramic Table Lamp,3,48,Marketplace
+FW-10778,15-12-2025,Paul Hall,South,Electronics,USB-C Hub 7-Port,1,49,Marketplace
+FW-10866,11-11-2025,Dana Baker,Midwest,Home,Area Rug 5x7,2,149,Marketplace
+FW-11036,12-03-2026,Carlos Martinez,East,Electronics,Wireless Charging Pad,1,29,Website
+FW-10655,05-09-2025,Tara Clark,South,Electronics,Noise-Isolating Earbuds,1,45,Marketplace
+FW-11055,10-01-2026,Raj Moore,East,Home,Ceramic Table Lamp,2,48,Website
+FW-10658,16-08-2025,Rosa Nguyen,South,Home,Wall Shelf Set,1,42,Website
+FW-10790,15-11-2025,Raj Hall,East,Home,Storage Ottoman,1,89,Marketplace
+FW-10562,30-07-2025,Maria Adams,Midwest,Office,Whiteboard 36in,1,55,Website
+FW-10711,24-12-2025,Emily Adams,East,Electronics,Noise-Isolating Earbuds,2,45,Website
+FW-11096,01-01-2026,Emily Chen,Midwest,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-10940,01-05-2026,Chloe Lewis,East,Office,Filing Cabinet,1,129,Website
+FW-10615,21-07-2025,Luis Davis,East,Home,Wall Shelf Set,4,42,Website
+FW-11219,09-05-2026,Priya Smith,Midwest,Kitchen,Electric Kettle,1,52,Website
+FW-10864,28-11-2025,Raj Jackson,Midwest,Electronics,Smart Plug 4-Pack,1,34,Website
+FW-11180,16-04-2026,Luis Scott,South,Office,Whiteboard 36in,1,55,Marketplace
+FW-11033,23-02-2026,Raj Wilson,Midwest,Home,Picture Frame Set,2,22,Marketplace
+FW-11201,16-04-2026,Tara Wilson,West,Home,Curtain Panel Pair,1,39,Marketplace
+FW-11284,05-04-2026,Ken Walker,East,Office,Standing Desk Riser,2,89,Website
+FW-10569,05-07-2025,Sam Garcia,South,Kitchen,French Press 34oz,3,36,Website
+FW-10714,02-11-2025,Raj Taylor,South,Home,Throw Blanket,1,35,Website
+FW-11164,14-05-2026,Miguel Young,West,Home,Wall Shelf Set,2,42,Website
+FW-10587,27-07-2025,Beth Campbell,Midwest,Home,Throw Blanket,3,35,Marketplace
+FW-10997,20-03-2026,Priya Young,East,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10825,10-11-2025,Victor Adams,West,Home,Throw Blanket,1,35,Social
+FW-10666,03-07-2025,Priya Martinez,Midwest,Home,Throw Blanket,1,35,Website
+FW-10801,03-11-2025,Maria Lee,East,Home,Scented Candle Trio,1,28,Marketplace
+FW-10693,18-07-2025,Aisha Davis,West,Office,LED Desk Lamp,1,32,Marketplace
+FW-10677,18-07-2025,Emily Moore,West,Office,Desk Organizer Set,1,24,Marketplace
+FW-11208,11-06-2026,Dana Lee,West,Electronics,Laptop Stand Aluminum,2,42,Marketplace
+FW-11034,02-02-2026,James Garcia,South,Kitchen,Cold Brew Pitcher,2,31,Website
+FW-10791,01-12-2025,Sofia Lee,East,Office,Filing Cabinet,1,129,Website
+FW-10519,12-07-2025,Paul Clark,South,Home,Ceramic Table Lamp,1,48,Website
+FW-11045,05-02-2026,Wei Campbell,East,Home,Scented Candle Trio,1,28,Website
+FW-10943,11-02-2026,Luis White,South,Home,Storage Ottoman,2,89,Website
+FW-10638,27-09-2025,Omar Young,West,Home,Area Rug 5x7,1,149,Marketplace
+FW-11293,19-06-2026,Dana Taylor,West,Home,Throw Blanket,2,35,Social
+FW-10755,19-10-2025,Hannah Harris,Midwest,Home,Wall Shelf Set,2,42,Website
+FW-11003,07-01-2026,Lily Campbell,South,Office,LED Desk Lamp,2,32,Website
+FW-10549,07-12-2025,Omar Adams,South,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-11082,19-03-2026,Victor King,East,Home,Scented Candle Trio,1,28,Website
+FW-11032,02-01-2026,Raj Martinez,Midwest,Office,Standing Desk Riser,1,89,Website
+FW-10919,22-03-2026,Priya Moore,East,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-11123,15-05-2026,Emily Young,East,Office,Keyboard Wrist Rest,1,15,Website
+FW-11248,17-06-2026,Sam Wright,Midwest,Kitchen,Knife Block Set,1,95,Website
+FW-10676,07-03-2025,Miguel Young,West,Kitchen,Electric Kettle,1,52,Social
+FW-10918,26-02-2026,Tara Scott,East,Electronics,USB-C Hub 7-Port,2,49,Marketplace
+FW-11108,14-05-2026,James Chen,South,Home,Throw Blanket,1,35,Website
+FW-10937,04-02-2026,Jack Garcia,South,Kitchen,Knife Block Set,2,95,Website
+FW-11073,19-02-2026,Hannah Johnson,Midwest,Electronics,Bluetooth Speaker Mini,1,39,Website
+FW-10799,11-10-2025,Sam Davis,South,Office,Whiteboard 36in,1,55,Marketplace
+FW-11172,27-04-2026,Rosa Nguyen,East,Kitchen,Glass Storage 10-Piece,1,38,Website
+FW-10601,22-09-2025,Beth Anderson,South,Home,Throw Blanket,1,35,Marketplace
+FW-10955,17-01-2026,Wei Walker,West,Kitchen,Bamboo Cutting Board,2,27,Marketplace
+FW-10555,12-08-2025,Dana Garcia,East,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-11167,05-09-2026,Rosa Johnson,West,Home,Scented Candle Trio,3,28,Website
+FW-10886,27-12-2025,Aisha Clark,West,Home,Picture Frame Set,1,22,Website
+FW-10941,01-09-2026,Andre Campbell,West,Electronics,Cable Management Kit,1,18,Website
+FW-10831,12-09-2025,Omar Lewis,South,Home,Picture Frame Set,1,22,Social
+FW-11025,27-02-2026,Priya Baker,South,Office,Whiteboard 36in,1,55,Marketplace
+FW-10820,17-10-2025,Hannah Anderson,West,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-11234,21-06-2026,Sofia Clark,East,Electronics,Noise-Isolating Earbuds,4,45,Social
+FW-11075,02-01-2026,Ethan Wilson,West,Kitchen,Electric Kettle,1,52,Website
+FW-10756,01-11-2025,Hannah Jackson,West,Kitchen,Knife Block Set,2,95,Social
+FW-10964,27-01-2026,Ethan Smith,South,Home,Wall Shelf Set,4,42,Marketplace
+FW-11264,12-04-2026,Raj Jackson,West,Home,Ceramic Table Lamp,3,48,Marketplace
+FW-11029,24-03-2026,Sam Harris,South,Electronics,Bluetooth Speaker Mini,1,39,Marketplace
+FW-10667,15-08-2025,Daniel Lewis,Midwest,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-10899,15-11-2025,Nina Nguyen,East,Office,Whiteboard 36in,1,55,Marketplace
+FW-11262,16-05-2026,Priya Moore,East,Electronics,Webcam 1080p,1,59,Social
+FW-10572,12-07-2025,Paul Moore,Midwest,Home,Picture Frame Set,1,22,Website
+FW-11239,15-05-2026,Nina Martinez,South,Kitchen,Glass Storage 10-Piece,1,38,Marketplace
+FW-11155,30-05-2026,Emily Campbell,Midwest,Office,Ergonomic Desk Chair,2,179,Website
+FW-10987,14-02-2026,Lily Adams,Midwest,Electronics,Wireless Charging Pad,3,29,Marketplace
+FW-10721,15-12-2025,Rosa Davis,East,Office,Keyboard Wrist Rest,1,15,Website
+FW-11218,04-08-2026,Sofia Scott,Midwest,Electronics,USB-C Hub 7-Port,3,49,Social
+FW-10892,23-12-2025,Priya Baker,West,Home,Storage Ottoman,2,89,Website
+FW-11048,15-01-2026,Lily Rivera,South,Electronics,USB-C Hub 7-Port,1,49,Marketplace
+FW-10879,22-11-2025,Rosa Brown,South,Office,Ergonomic Desk Chair,3,179,Website
+FW-10800,12-02-2025,Raj Harris,East,Kitchen,Bamboo Cutting Board,2,27,Website
+FW-10992,01-08-2026,Wei Baker,West,Office,Standing Desk Riser,1,89,Website
+FW-10846,09-11-2025,Beth Brown,East,Office,LED Desk Lamp,1,32,Social
+FW-10694,16-09-2025,Miguel Martinez,Midwest,Electronics,Bluetooth Speaker Mini,1,39,Website
+FW-11197,22-06-2026,Maria Wilson,West,Kitchen,Electric Kettle,2,52,Social
+FW-11035,20-01-2026,Chloe Scott,Unknown,Office,LED Desk Lamp,1,32,Website
+FW-11127,10-06-2026,Andre Brown,East,Home,Storage Ottoman,1,89,Website
+FW-10954,14-03-2026,Tara Scott,South,Home,Area Rug 5x7,3,149,Marketplace
+FW-11137,06-09-2026,Grace Young,Midwest,Office,Whiteboard 36in,2,55,Website
+FW-11257,28-06-2026,Carlos White,Midwest,Kitchen,Glass Storage 10-Piece,1,38,Marketplace
+FW-11076,23-01-2026,Aisha Garcia,Midwest,Home,Scented Candle Trio,2,28,Marketplace
+FW-10959,09-01-2026,Sofia Chen,West,Kitchen,Glass Storage 10-Piece,2,38,Website
+FW-11126,20-05-2026,Wei Clark,East,Electronics,Laptop Stand Aluminum,3,42,Social
+FW-11173,13-05-2026,Priya Campbell,South,Home,Throw Blanket,3,35,Website
+FW-10816,28-12-2025,Priya Hall,East,Office,Whiteboard 36in,2,55,Marketplace
+FW-11027,20-01-2026,Ken Young,East,Electronics,Noise-Isolating Earbuds,1,45,Marketplace
+FW-10996,28-02-2026,Paul Clark,East,Home,Picture Frame Set,1,22,Marketplace
+FW-10882,13-11-2025,Andre Adams,Midwest,Office,Keyboard Wrist Rest,2,15,Website
+FW-10596,08-03-2025,Aisha Wilson,South,Office,Monitor Arm,1,45,Marketplace
+FW-10928,03-02-2026,Luis Wright,East,Office,Whiteboard 36in,2,55,Social
+FW-11125,16-06-2026,Paul Smith,West,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-10715,13-11-2025,Rosa Garcia,East,Office,Monitor Arm,1,45,Social
+FW-10690,07-08-2025,Lily Lewis,South,Electronics,Bluetooth Speaker Mini,1,39,Social
+FW-11050,07-03-2026,Chloe Wilson,East,Home,Storage Ottoman,1,89,Website
+FW-10528,13-09-2025,Luis Young,South,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-11295,05-06-2026,Jack Brown,West,Electronics,Bluetooth Speaker Mini,2,39,Website
+FW-11113,01-05-2026,Raj Baker,East,Kitchen,Electric Kettle,1,52,Website
+FW-11090,01-06-2026,Amy Clark,South,Home,Ceramic Table Lamp,1,48,Social
+FW-10744,11-06-2025,Chloe Baker,Midwest,Home,Area Rug 5x7,1,149,Marketplace
+FW-11255,05-06-2026,Maria King,East,Office,Whiteboard 36in,1,55,Marketplace
+FW-11138,07-04-2026,Paul Clark,South,Office,Ergonomic Desk Chair,1,179,Social
+FW-10781,24-11-2025,Grace Lee,East,Electronics,Smart Plug 4-Pack,3,34,Marketplace
+FW-11227,21-06-2026,Aisha Scott,East,Home,Scented Candle Trio,1,28,Website
+FW-10934,09-01-2026,Raj Nguyen,South,Office,Standing Desk Riser,1,89,Website
+FW-10729,26-10-2025,Victor Lee,South,Kitchen,Bamboo Cutting Board,3,27,Website
+FW-11291,23-05-2026,Grace Lewis,East,Electronics,USB-C Hub 7-Port,1,49,Marketplace
+FW-10536,15-09-2025,Chloe King,West,Electronics,Laptop Stand Aluminum,2,42,Marketplace
+FW-11274,24-05-2026,Amy Walker,West,Home,Picture Frame Set,1,22,Website
+FW-10682,30-07-2025,Lily White,West,Electronics,Cable Management Kit,2,18,Website
+FW-11041,19-03-2026,James Wilson,West,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10847,31-12-2025,Amy Patel,East,Office,Standing Desk Riser,3,89,Marketplace
+FW-11175,19-04-2026,Sam Jackson,Midwest,Home,Picture Frame Set,3,22,Marketplace
+FW-11235,12-06-2026,Andre Campbell,East,Electronics,Webcam 1080p,1,59,Marketplace
+FW-10809,17-12-2025,Ethan Davis,South,Office,Monitor Arm,1,45,Website
+FW-11163,25-06-2026,Beth Smith,East,Office,Ergonomic Desk Chair,1,179,Marketplace
+FW-11064,03-03-2026,Luis Taylor,South,Office,Ergonomic Desk Chair,3,179,Website
+FW-10885,26-11-2025,Emily Brown,Midwest,Home,Area Rug 5x7,1,149,Website
+FW-10844,27-12-2025,James Adams,South,Office,Ergonomic Desk Chair,3,179,Marketplace
+FW-10760,16-10-2025,Luis Anderson,Midwest,Office,Ergonomic Desk Chair,2,179,Website
+FW-10914,16-02-2026,Andre Clark,South,Home,Ceramic Table Lamp,1,48,Marketplace
+FW-10719,14-11-2025,Chloe Davis,East,Electronics,Wireless Charging Pad,3,29,Website
+FW-10707,04-10-2025,Tara Martinez,Midwest,Home,Wall Shelf Set,2,42,Website
+FW-10561,24-08-2025,Hannah Scott,Unknown,Office,Ergonomic Desk Chair,3,179,Website
+FW-10510,18-08-2025,Chloe Campbell,Midwest,Electronics,Webcam 1080p,1,59,Marketplace
+FW-10708,27-11-2025,Ethan Brown,East,Kitchen,Bamboo Cutting Board,2,27,Social
+FW-10649,18-09-2025,Maria Nguyen,South,Home,Storage Ottoman,1,89,Marketplace
+FW-11120,01-04-2026,Hannah Smith,Unknown,Home,Throw Blanket,1,35,Marketplace
+FW-11091,25-02-2026,Maria Moore,West,Kitchen,French Press 34oz,1,36,Marketplace
+FW-11018,11-03-2026,James Garcia,West,Office,Desk Organizer Set,1,24,Website
+FW-11128,09-04-2026,Nina Adams,West,Office,LED Desk Lamp,2,32,Social
+FW-11054,03-06-2026,Aisha Harris,East,Home,Wall Shelf Set,3,42,Marketplace
+FW-10757,17-12-2025,Emily King,Midwest,Electronics,Cable Management Kit,1,18,Social
+FW-10668,08-03-2025,Maria White,Midwest,Home,Throw Blanket,1,35,Social
+FW-11240,09-06-2026,Sofia Baker,East,Home,Storage Ottoman,1,89,Social
+FW-10894,14-10-2025,James Baker,West,Office,Filing Cabinet,3,129,Marketplace
+FW-11140,17-06-2026,Ken Lewis,Unknown,Kitchen,French Press 34oz,1,36,Website
+FW-10671,25-07-2025,Tara Harris,South,Kitchen,Electric Kettle,1,52,Website
+FW-10912,28-01-2026,Sofia Nguyen,West,Home,Picture Frame Set,2,22,Website
+FW-11049,07-03-2026,Beth Moore,Midwest,Home,Scented Candle Trio,2,28,Marketplace
+FW-10817,23-11-2025,Ken Davis,South,Office,Desk Organizer Set,1,24,Website
+FW-11104,19-05-2026,Raj Taylor,Midwest,Office,Ergonomic Desk Chair,1,179,Marketplace
+FW-11228,07-05-2026,Emily Nguyen,East,Electronics,USB-C Hub 7-Port,3,49,Marketplace
+FW-10630,17-09-2025,Sam Harris,Midwest,Electronics,USB-C Hub 7-Port,2,49,Website
+FW-10633,01-08-2025,Daniel Clark,East,Office,Filing Cabinet,1,129,Website
+FW-10688,08-03-2025,Hannah Taylor,East,Kitchen,French Press 34oz,1,36,Marketplace
+FW-10564,09-07-2025,Wei White,Midwest,Electronics,Cable Management Kit,4,18,Website
+FW-10637,09-06-2025,Emily Brown,West,Office,Desk Organizer Set,1,24,Website
+FW-10979,09-03-2026,Dana Harris,Unknown,Office,Monitor Arm,2,45,Website
+FW-10673,12-09-2025,Beth Brown,Midwest,Kitchen,Glass Storage 10-Piece,2,38,Marketplace
+FW-11099,23-01-2026,Nina Johnson,South,Electronics,Webcam 1080p,1,59,Social
+FW-10725,04-11-2025,Priya Scott,South,Home,Picture Frame Set,2,22,Marketplace
+FW-11028,14-03-2026,Tara Anderson,South,Electronics,USB-C Hub 7-Port,1,49,Social
+FW-11142,23-05-2026,Victor Chen,West,Home,Picture Frame Set,2,22,Marketplace
+FW-11116,05-05-2026,Luis Nguyen,East,Electronics,Cable Management Kit,2,18,Website
+FW-11203,20-04-2026,Andre King,West,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10631,06-09-2025,Ken Jackson,West,Home,Scented Candle Trio,2,28,Marketplace
+FW-10653,30-07-2025,Nina Green,West,Kitchen,Cast Iron Skillet 12in,2,44,Marketplace
+FW-10944,27-03-2026,Dana Harris,Midwest,Office,LED Desk Lamp,1,32,Website
+FW-10586,22-08-2025,Miguel Patel,East,Office,Standing Desk Riser,1,89,Website
+FW-11121,05-06-2026,Carlos Chen,Midwest,Home,Area Rug 5x7,1,149,Social
+FW-10868,14-11-2025,Aisha Nguyen,East,Home,Picture Frame Set,1,22,Website
+FW-10865,30-10-2025,Emily Walker,East,Kitchen,Spice Rack Carousel,1,33,Website
+FW-10870,15-10-2025,Carlos King,West,Office,Keyboard Wrist Rest,1,15,Website
+FW-10904,08-03-2026,Lily Lewis,Midwest,Office,Keyboard Wrist Rest,1,15,Marketplace
+FW-11204,28-06-2026,Chloe Wright,South,Home,Picture Frame Set,1,22,Marketplace
+FW-11024,28-03-2026,Wei Martinez,East,Electronics,Webcam 1080p,2,59,Website
+FW-10953,26-03-2026,Jack White,West,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-11211,21-05-2026,Omar Brown,South,Home,Throw Blanket,1,35,Website
+FW-10748,16-12-2025,Rosa Rivera,Midwest,Home,Area Rug 5x7,1,149,Website
+FW-10664,22-07-2025,Omar Garcia,East,Home,Ceramic Table Lamp,2,48,Marketplace
+FW-11300,07-04-2026,Ken Hall,Midwest,Home,Curtain Panel Pair,1,39,Social
+FW-10583,10-09-2025,Paul Wilson,South,Home,Picture Frame Set,1,22,Website
+FW-11150,23-05-2026,Tara Brown,Midwest,Office,Whiteboard 36in,1,55,Website
+FW-11122,19-06-2026,Priya Nguyen,South,Office,Whiteboard 36in,2,55,Marketplace
+FW-11224,05-06-2026,Ken Lee,West,Kitchen,Electric Kettle,1,52,Marketplace
+FW-10974,02-03-2026,Hannah Chen,Midwest,Electronics,Bluetooth Speaker Mini,3,39,Social
+FW-10639,12-07-2025,Jack Patel,West,Electronics,Bluetooth Speaker Mini,3,39,Website
+FW-11288,18-05-2026,Grace Lee,South,Office,LED Desk Lamp,1,32,Marketplace
+FW-10939,21-02-2026,Hannah Chen,South,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-10752,31-10-2025,James Nguyen,South,Home,Ceramic Table Lamp,2,48,Website
+FW-11083,14-03-2026,Miguel Young,South,Home,Area Rug 5x7,1,149,Marketplace
+FW-10647,18-09-2025,Wei White,East,Electronics,Laptop Stand Aluminum,1,42,Marketplace
+FW-10732,28-10-2025,Sam Wilson,Midwest,Home,Throw Blanket,3,35,Marketplace
+FW-10975,28-02-2026,Sofia Chen,Midwest,Home,Picture Frame Set,2,22,Marketplace
+FW-10724,13-10-2025,Luis Young,East,Electronics,Wireless Charging Pad,1,29,Website
+FW-10550,25-09-2025,Luis Chen,West,Home,Scented Candle Trio,3,28,Social
+FW-11272,23-04-2026,Beth Smith,East,Kitchen,French Press 34oz,1,36,Marketplace
+FW-10521,15-07-2025,Hannah Campbell,West,Home,Ceramic Table Lamp,1,48,Website
+FW-10556,30-08-2025,Dana Harris,Unknown,Electronics,Laptop Stand Aluminum,2,42,Website
+FW-10626,23-07-2025,Raj Anderson,East,Office,Monitor Arm,2,45,Marketplace
+FW-10753,29-10-2025,Carlos White,Midwest,Home,Scented Candle Trio,2,28,Marketplace
+FW-10951,18-02-2026,Luis Young,South,Home,Curtain Panel Pair,1,39,Marketplace
+FW-10565,24-08-2025,Raj Wilson,West,Office,Desk Organizer Set,1,24,Website
+FW-10977,19-03-2026,Carlos Anderson,Midwest,Home,Picture Frame Set,1,22,Social
+FW-10603,10-07-2025,Jack Davis,South,Home,Ceramic Table Lamp,1,48,Marketplace
+FW-10850,23-10-2025,Beth Martinez,West,Office,Keyboard Wrist Rest,1,15,Marketplace
+FW-11098,31-03-2026,Grace King,Unknown,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-10848,27-11-2025,Tara Chen,East,Home,Ceramic Table Lamp,3,48,Website
+FW-10589,15-07-2025,Dana Brown,East,Office,Keyboard Wrist Rest,3,15,Marketplace
+FW-11086,20-02-2026,Maria Green,South,Home,Area Rug 5x7,2,149,Website
+FW-10898,27-11-2025,Maria Johnson,West,Office,Keyboard Wrist Rest,2,15,Website
+FW-10829,13-10-2025,Tara King,South,Office,Keyboard Wrist Rest,1,15,Social
+FW-10920,13-03-2026,Lily Lewis,West,Home,Ceramic Table Lamp,1,48,Marketplace
+FW-10607,09-03-2025,Luis Adams,Midwest,Electronics,Smart Plug 4-Pack,1,34,Website
+FW-10900,05-12-2025,Tara Lewis,South,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-10821,01-11-2025,Daniel King,East,Home,Scented Candle Trio,1,28,Marketplace
+FW-10833,11-12-2025,Wei Green,West,Kitchen,Cold Brew Pitcher,4,31,Marketplace
+FW-10534,14-07-2025,Dana Brown,South,Kitchen,Spice Rack Carousel,1,33,Website
+FW-10526,10-09-2025,Beth Wilson,South,Electronics,Wireless Charging Pad,1,29,Website
+FW-10742,12-10-2025,Luis Campbell,West,Electronics,Laptop Stand Aluminum,1,42,Marketplace
+FW-11080,01-03-2026,Priya Jackson,West,Electronics,Webcam 1080p,1,59,Website
+FW-11189,13-06-2026,Paul Hall,Midwest,Electronics,Laptop Stand Aluminum,2,42,Website
+FW-11102,14-05-2026,Ethan Johnson,West,Office,Standing Desk Riser,1,89,Social
+FW-10884,08-10-2025,Maria Martinez,West,Home,Area Rug 5x7,1,149,Website
+FW-10949,03-02-2026,Emily Chen,Unknown,Kitchen,Cast Iron Skillet 12in,3,44,Website
+FW-10522,07-09-2025,Aisha Rivera,South,Electronics,Bluetooth Speaker Mini,4,39,Website
+FW-10544,15-08-2025,Omar Walker,West,Home,Throw Blanket,4,35,Website
+FW-10924,15-01-2026,Lily Nguyen,West,Kitchen,Spice Rack Carousel,1,33,Marketplace
+FW-10532,26-08-2025,Ethan Anderson,West,Kitchen,Spice Rack Carousel,3,33,Social
+FW-11143,13-05-2026,Chloe Patel,West,Electronics,USB-C Hub 7-Port,1,49,Social
+FW-10734,28-12-2025,Priya Green,East,Kitchen,Knife Block Set,2,95,Social
+FW-10585,23-09-2025,Luis Patel,West,Office,Keyboard Wrist Rest,2,15,Website
+FW-11124,25-06-2026,Raj Young,West,Electronics,USB-C Hub 7-Port,4,49,Website
+FW-10969,08-03-2026,Tara Lee,East,Home,Scented Candle Trio,1,28,Social
+FW-11250,19-05-2026,Victor Campbell,West,Office,Filing Cabinet,2,129,Website
+FW-10877,11-01-2025,Luis Clark,East,Electronics,Cable Management Kit,1,18,Marketplace
+FW-11069,16-03-2026,Victor Campbell,East,Electronics,USB-C Hub 7-Port,1,49,Marketplace
+FW-11020,03-04-2026,Andre Baker,Midwest,Home,Scented Candle Trio,2,28,Marketplace
+FW-11109,16-05-2026,Sofia Lee,Midwest,Home,Scented Candle Trio,1,28,Social
+FW-10577,10-07-2025,Carlos Johnson,West,Office,Monitor Arm,3,45,Marketplace
+FW-11039,22-03-2026,Ethan Hall,Midwest,Kitchen,Spice Rack Carousel,1,33,Website
+FW-11202,21-05-2026,Sam Lee,South,Home,Ceramic Table Lamp,1,48,Marketplace
+FW-11162,18-06-2026,Omar Jackson,South,Home,Ceramic Table Lamp,1,48,Website
+FW-10747,27-12-2025,Hannah Nguyen,South,Kitchen,Knife Block Set,2,95,Website
+FW-11132,25-06-2026,Priya Rivera,South,Home,Throw Blanket,1,35,Social
+FW-10588,24-09-2025,Ethan King,Unknown,Office,LED Desk Lamp,4,32,Marketplace
+FW-11245,14-05-2026,Daniel Wilson,West,Kitchen,Knife Block Set,1,95,Marketplace
+FW-10794,19-11-2025,Emily Taylor,West,Kitchen,Electric Kettle,1,52,Website
+FW-10697,21-08-2025,Victor King,East,Office,Keyboard Wrist Rest,3,15,Website
+FW-10610,10-07-2025,Omar Anderson,South,Kitchen,Glass Storage 10-Piece,1,38,Website
+FW-11097,01-03-2026,Daniel Brown,East,Home,Storage Ottoman,1,89,Website
+FW-10871,25-11-2025,Emily Campbell,Midwest,Electronics,USB-C Hub 7-Port,4,49,Website
+FW-10566,02-08-2025,Nina Taylor,West,Electronics,Wireless Charging Pad,1,29,Website
+FW-10652,28-07-2025,Daniel King,East,Office,Standing Desk Riser,1,89,Website
+FW-10785,04-10-2025,Aisha Clark,East,Home,Picture Frame Set,1,22,Marketplace
+FW-11238,28-06-2026,Jack Johnson,West,Home,Wall Shelf Set,2,42,Website
+FW-11118,07-04-2026,Victor Smith,Midwest,Home,Area Rug 5x7,1,149,Social
+FW-11214,28-06-2026,Rosa Harris,Midwest,Kitchen,Cold Brew Pitcher,1,31,Website
+FW-11226,12-05-2026,James Rivera,South,Home,Picture Frame Set,1,22,Social
+FW-11149,29-04-2026,Sam Garcia,East,Kitchen,Bamboo Cutting Board,2,27,Website
+FW-10982,01-02-2026,Beth Martinez,Midwest,Office,Whiteboard 36in,1,55,Website
+FW-10745,13-11-2025,Maria Walker,West,Electronics,Smart Plug 4-Pack,1,34,Website
+FW-11059,24-04-2026,Dana Walker,East,Kitchen,Whiteboard 36in,1,55,Marketplace
+FW-11016,10-03-2026,Omar Taylor,West,Office,Cable Management Kit,4,18,Social
+FW-10680,02-11-2026,Maria Anderson,East,Electronics,Standing Desk Riser,1,89,Website
+FW-10769,06-09-2025,Lily King,East,Office,Picture Frame Set,3,22,Social
+FW-10763,21-10-2025,Lily Scott,South,Home,Wireless Charging Pad,1,29,Social
+FW-11021,27-11-2025,Ken Smith,Midwest,Electronics,Glass Storage 10-Piece,2,38,Marketplace
+FW-10858,01-01-2026,Paul Campbell,Midwest,Kitchen,Laptop Stand Aluminum,1,42,Website
+FW-10985,11-12-2025,Jack Clark,West,Electronics,Cold Brew Pitcher,1,31,Marketplace
+FW-10716,21-02-2026,Carlos Jackson,West,Kitchen,Glass Storage 10-Piece,1,38,Website
+FW-10709,11-11-2025,Priya Jackson,West,Kitchen,Glass Storage 10-Piece,1,38,Marketplace
+FW-10948,02-10-2025,Emily White,West,Kitchen,Desk Organizer Set,1,24,Website
+FW-10808,02-02-2026,Beth Patel,South,Office,Filing Cabinet,2,129,Website
+FW-11160,08-10-2025,Jack Green,West,Office,Laptop Stand Aluminum,1,42,Social
+FW-11247,05-06-2026,Raj Chen,West,Electronics,Picture Frame Set,1,22,Social
+FW-10611,13-05-2026,Wei Davis,West,Home,Keyboard Wrist Rest,3,15,Social
+FW-10735,30-07-2025,Maria Nguyen,East,Office,Ergonomic Desk Chair,1,179,Social
+FW-10901,25-10-2025,Sam Rivera,West,Office,LED Desk Lamp,1,32,Website
+FW-10698,18-03-2026,James Anderson,South,Office,Bamboo Cutting Board,1,27,Marketplace
+FW-10852,15-08-2025,James Jackson,South,Kitchen,Bamboo Cutting Board,1,27,Website
+FW-10574,05-12-2025,Nina Taylor,West,Kitchen,Cold Brew Pitcher,2,31,Website
+FW-10684,17-07-2025,Wei Smith,South,Kitchen,Throw Blanket,1,35,Website
+FW-10957,18-09-2025,Ethan Rivera,West,Home,Whiteboard 36in,1,55,Marketplace
+FW-10691,14-02-2026,Luis Green,West,Office,Wireless Charging Pad,1,29,Social
+FW-10933,21-07-2025,Dana Wilson,East,Electronics,Standing Desk Riser,1,89,Website
+FW-10966,08-01-2026,Aisha Young,South,Office,Bluetooth Speaker Mini,2,39,Marketplace
+FW-10553,22-01-2026,Omar Patel,West,Electronics,Laptop Stand Aluminum,1,42,Social
+FW-11071,20-09-2025,Beth Moore,Midwest,Electronics,Laptop Stand Aluminum,1,42,Website
+FW-10594,21-02-2026,James Wright,East,Electronics,Keyboard Wrist Rest,1,15,Marketplace
+FW-10796,22-09-2025,Grace Martinez,South,Office,Cold Brew Pitcher,2,31,Website
+FW-11043,06-11-2025,Victor Clark,East,Kitchen,USB-C Hub 7-Port,1,49,Marketplace
+FW-11131,19-02-2026,Wei Davis,West,Electronics,Bluetooth Speaker Mini,1,39,Website
+FW-10983,04-06-2026,Miguel Baker,West,Electronics,Monitor Arm,2,45,Social
+FW-11010,01-02-2026,Ken Wright,West,Office,Throw Blanket,2,35,Website
+FW-11205,02-02-2026,Jack Wilson,East,Home,Standing Desk Riser,2,89,Website
+FW-11179,18-03-2026,James Anderson,South,Office,LED Desk Lamp,2,32,Marketplace
+FW-10902,09-05-2026,Chloe Brown,Midwest,Electronics,Filing Cabinet,1,129,Website
+FW-11030,24-04-2026,Daniel Jackson,Midwest,Office,Area Rug 5x7,4,149,Website
+FW-10704,12-07-2025,Jack Patel,West,Electronics,Wall Shelf Set,1,42,Social
+FW-10986,18-04-2026,Omar Adams,Midwest,Office,Curtain Panel Pair,2,39,Marketplace
+FW-11263,26-03-2026,Ethan Taylor,South,Office,Cold Brew Pitcher,1,31,Social
+FW-10895,02-08-2026,Maria Davis,East,Home,Curtain Panel Pair,3,39,Website
+FW-11105,20-10-2025,Dana Walker,East,Home,Cast Iron Skillet 12in,1,44,Marketplace
+FW-10838,22-03-2026,Rosa White,West,Home,Knife Block Set,1,95,Website
+FW-10579,09-06-2026,Lily Lewis,West,Kitchen,Wireless Charging Pad,2,29,Marketplace
+FW-10675,24-10-2025,Daniel Garcia,West,Home,Ergonomic Desk Chair,1,179,Website
+FW-11056,06-04-2026,Ethan Anderson,Midwest,Kitchen,Monitor Arm,2,45,Marketplace
+FW-10910,09-11-2025,Ethan Green,South,Kitchen,Bluetooth Speaker Mini,1,39,Website
+FW-10662,22-07-2025,Chloe Clark,Midwest,Electronics,Monitor Arm,3,45,Website
+FW-11244,28-07-2025,Emily Baker,West,Office,Noise-Isolating Earbuds,3,45,Marketplace
+FW-11236,06-02-2026,Chloe Hall,West,Office,Scented Candle Trio,1,28,Website
+FW-11246,22-03-2026,Ethan Nguyen,Midwest,Electronics,Ceramic Table Lamp,3,48,Website
+FW-10908,22-07-2025,Amy Anderson,South,Office,Keyboard Wrist Rest,1,15,Marketplace
+FW-10970,05-06-2026,Jack Chen,Midwest,Electronics,Desk Organizer Set,1,24,Website
+FW-11252,28-04-2026,Paul Lee,Midwest,Home,Bluetooth Speaker Mini,1,39,Website
+FW-11136,30-05-2026,Priya Young,West,Home,Cold Brew Pitcher,1,31,Website
+FW-10726,26-02-2026,Lily Walker,West,Office,Monitor Arm,1,45,Website
+FW-10787,17-01-2026,Amy Garcia,East,Office,Glass Storage 10-Piece,1,38,Social
+FW-10699,06-01-2026,Daniel White,West,Electronics,Knife Block Set,1,95,Marketplace
+FW-10679,27-06-2026,Dana Martinez,West,Kitchen,Smart Plug 4-Pack,1,34,Website
+FW-11133,09-11-2025,Maria Walker,South,Office,Standing Desk Riser,1,89,Marketplace
+FW-10999,22-10-2025,Emily Moore,East,Kitchen,Whiteboard 36in,2,55,Website
+FW-10718,07-12-2025,Lily Adams,South,Kitchen,Wall Shelf Set,2,42,Marketplace
+FW-11094,08-01-2025,Dana Nguyen,South,Electronics,Wireless Charging Pad,1,29,Website
+FW-11066,14-06-2026,Tara Nguyen,Midwest,Office,Curtain Panel Pair,1,39,Website
+FW-10930,02-03-2026,Emily Green,West,Office,Ceramic Table Lamp,3,48,Website
+FW-10925,06-12-2025,Nina Clark,East,Home,Cold Brew Pitcher,1,31,Website
+FW-10823,17-01-2026,Chloe Taylor,West,Electronics,Wireless Charging Pad,2,29,Marketplace
+FW-11042,19-02-2026,Tara Baker,East,Home,Throw Blanket,1,35,Marketplace
+FW-10802,22-02-2026,Sam White,Midwest,Home,Bamboo Cutting Board,1,27,Marketplace
+FW-10968,29-03-2026,Raj Chen,Midwest,Kitchen,Storage Ottoman,1,89,Website
+FW-10916,10-05-2025,Maria Rivera,Midwest,Electronics,Keyboard Wrist Rest,1,15,Social
+FW-10524,11-03-2026,Wei Nguyen,South,Home,Whiteboard 36in,1,55,Website
+FW-10548,02-10-2025,Miguel Chen,East,Kitchen,Ergonomic Desk Chair,3,179,Marketplace
+FW-10784,18-01-2026,Omar Lee,South,Home,Smart Plug 4-Pack,1,34,Website
+FW-11008,03-07-2026,Maria Anderson,Midwest,Office,Cold Brew Pitcher,2,31,Website
+FW-10625,03-09-2025,Sofia Taylor,South,Office,Whiteboard 36in,1,55,Marketplace
+FW-10546,31-07-2025,Emily Chen,East,Office,Standing Desk Riser,2,89,Marketplace
+FW-11067,05-10-2025,Ken Young,Midwest,Electronics,Wall Shelf Set,1,42,Website
+FW-10512,07-03-2026,Tara Patel,West,Kitchen,Electric Kettle,1,52,Marketplace
+FW-10674,25-07-2025,Hannah Hall,East,Office,Throw Blanket,2,35,Website
+FW-10701,08-06-2025,Priya King,South,Office,Ergonomic Desk Chair,2,179,Website
+FW-11261,03-02-2026,Miguel Rivera,East,Home,USB-C Hub 7-Port,1,49,Marketplace
+FW-10508,25-08-2025,Luis Garcia,East,Kitchen,Noise-Isolating Earbuds,2,45,Website
+FW-11281,24-08-2025,Beth Campbell,Midwest,Home,Curtain Panel Pair,2,39,Marketplace
+FW-11177,20-12-2025,Raj Garcia,East,Office,Glass Storage 10-Piece,2,38,Marketplace
+FW-10501,30-05-2026,Aisha Clark,East,Electronics,Curtain Panel Pair,1,39,Website
+FW-11168,31-07-2025,Dana Martinez,South,Electronics,Bamboo Cutting Board,1,27,Marketplace
+FW-11174,20-06-2026,Emily Garcia,South,Home,Monitor Arm,1,45,Website
+FW-10960,26-04-2026,Beth Lewis,South,Kitchen,Noise-Isolating Earbuds,3,45,Marketplace
+FW-11209,12-09-2025,Jack Lee,East,Home,Picture Frame Set,3,22,Website
+FW-10938,10-12-2025,Omar Garcia,South,Office,Filing Cabinet,2,129,Website
+FW-10529,27-05-2026,Sofia Young,Midwest,Kitchen,Ergonomic Desk Chair,2,179,Marketplace
+FW-11051,25-06-2026,Victor Harris,Midwest,Office,Whiteboard 36in,1,55,Website
+FW-10989,15-03-2026,Ken White,West,Electronics,Monitor Arm,1,45,Marketplace
+FW-10730,11-06-2026,Daniel Young,Unknown,Home,French Press 34oz,1,36,Website
+FW-10731,14-03-2026,Maria Brown,East,Office,Cold Brew Pitcher,2,31,Website
+FW-10875,09-04-2025,Omar Anderson,South,Office,Throw Blanket,3,35,Website
+FW-11298,03-09-2026,Omar Smith,West,Office,Whiteboard 36in,1,55,Marketplace
+FW-11002,21-01-2026,Rosa Wilson,Midwest,Office,LED Desk Lamp,2,32,Social
+FW-11015,07-11-2025,Jack Hall,South,Kitchen,Webcam 1080p,1,59,Website
+FW-11241,11-10-2025,Maria Patel,South,Kitchen,Bamboo Cutting Board,1,27,Marketplace
+FW-11011,14-10-2025,Rosa Jackson,Midwest,Home,Ergonomic Desk Chair,2,179,Marketplace
+FW-11047,06-04-2026,Paul Moore,South,Office,Cast Iron Skillet 12in,1,44,Marketplace
+FW-11192,02-10-2026,Andre Hall,Midwest,Office,Laptop Stand Aluminum,1,42,Website
+FW-11266,24-03-2026,Hannah Smith,South,Electronics,Cast Iron Skillet 12in,1,44,Website
+FW-10932,11-05-2026,Nina Smith,East,Kitchen,USB-C Hub 7-Port,1,49,Website
+FW-10909,13-03-2026,Jack Brown,Unknown,Office,Webcam 1080p,2,59,Website
+FW-10872,26-02-2026,Omar Moore,South,Kitchen,Cold Brew Pitcher,1,31,Marketplace
+FW-10774,26-04-2026,Tara King,Midwest,Electronics,LED Desk Lamp,2,32,Website
+FW-10575,21-05-2026,Daniel Anderson,Midwest,Kitchen,Bluetooth Speaker Mini,2,39,Website
+FW-10557,17-01-2026,Victor Anderson,East,Electronics,Desk Organizer Set,2,24,Website
+FW-11279,23-02-2026,Lily Davis,West,Electronics,Ergonomic Desk Chair,1,179,Website
+FW-10624,05-10-2025,James Anderson,West,Kitchen,Cable Management Kit,1,18,Website
+FW-11145,17-10-2025,Amy Harris,Midwest,Office,Glass Storage 10-Piece,1,38,Website
+FW-11187,20-07-2025,Tara Wright,East,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-10915,26-07-2025,Nina White,South,Office,Cable Management Kit,2,18,Website
+FW-10921,16-04-2026,Emily Rivera,East,Office,Cast Iron Skillet 12in,1,44,Website
+FW-10917,04-07-2025,Raj Wright,East,Electronics,Filing Cabinet,2,129,Social
+FW-10539,18-06-2026,Sofia Moore,East,Kitchen,Wall Shelf Set,2,42,Website
+FW-10878,22-03-2026,Ethan Hall,Midwest,Kitchen,Ceramic Table Lamp,4,48,Marketplace
+FW-10609,27-04-2026,Nina Martinez,Midwest,Electronics,Cable Management Kit,3,18,Website
+FW-10515,06-03-2026,Emily Johnson,South,Electronics,Keyboard Wrist Rest,1,15,Website
+FW-10972,05-02-2026,Nina Martinez,West,Kitchen,Wall Shelf Set,2,42,Website
+FW-10537,05-02-2026,Miguel Brown,East,Office,Bluetooth Speaker Mini,2,39,Marketplace
+FW-10559,10-07-2025,James Lee,Midwest,Home,Wireless Charging Pad,1,29,Marketplace
+FW-11087,10-04-2025,Luis Anderson,Midwest,Home,Monitor Arm,1,45,Marketplace
+FW-11092,19-09-2025,Daniel Anderson,East,Electronics,USB-C Hub 7-Port,1,49,Website
+FW-11225,09-06-2025,Daniel Jackson,West,Office,Noise-Isolating Earbuds,2,45,Marketplace
+FW-10855,11-03-2026,Miguel Lee,South,Home,Noise-Isolating Earbuds,1,45,Social
+FW-10814,26-09-2025,Victor Garcia,Midwest,Electronics,Cast Iron Skillet 12in,2,44,Social
+FW-10507,02-08-2025,Raj Clark,East,Electronics,Keyboard Wrist Rest,1,15,Website
+FW-10659,12-01-2026,Victor Hall,West,Office,Scented Candle Trio,2,28,Marketplace
+FW-11081,04-04-2026,Priya Garcia,East,Electronics,Webcam 1080p,2,59,Marketplace
+FW-10896,27-01-2026,Andre Lee,Midwest,Electronics,Bluetooth Speaker Mini,1,39,Marketplace
+FW-10636,25-04-2026,Wei Garcia,South,Electronics,Spice Rack Carousel,1,33,Website
+FW-11070,24-12-2025,Raj White,West,Office,Throw Blanket,2,35,Marketplace
+FW-11188,19-12-2025,Sofia Davis,Midwest,Electronics,Bluetooth Speaker Mini,1,39,Website
+FW-10863,11-04-2025,Jack Brown,Midwest,Kitchen,Area Rug 5x7,2,149,Marketplace
+FW-11040,28-07-2025,Aisha Scott,Midwest,Office,Glass Storage 10-Piece,1,38,Marketplace
+FW-10849,23-09-2025,Beth Lewis,West,Home,Spice Rack Carousel,2,33,Marketplace
+FW-10723,17-01-2026,James Wilson,South,Electronics,Bluetooth Speaker Mini,1,39,Marketplace
+FW-11181,06-12-2025,Jack White,West,Electronics,Ergonomic Desk Chair,1,179,Website
+FW-10830,09-01-2025,Aisha Harris,East,Kitchen,Knife Block Set,2,95,Website
+FW-11270,15-01-2026,Lily Baker,South,Home,Bluetooth Speaker Mini,2,39,Website
+FW-11053,01-05-2026,Tara Johnson,Midwest,Electronics,French Press 34oz,1,36,Website
+FW-10991,14-10-2025,Emily Young,East,Home,Desk Organizer Set,1,24,Website
+FW-11216,31-01-2026,Wei White,West,Kitchen,Curtain Panel Pair,2,39,Social
+FW-10772,31-10-2025,Beth Nguyen,Midwest,Kitchen,Spice Rack Carousel,2,33,Website
+FW-11157,13-10-2025,Dana Martinez,East,Electronics,Smart Plug 4-Pack,1,34,Marketplace
+FW-10981,30-05-2026,Tara Green,East,Office,Knife Block Set,2,95,Website
+FW-11196,25-12-2025,Chloe Wright,East,Kitchen,Spice Rack Carousel,1,33,Marketplace
+FW-11253,15-06-2026,Chloe Harris,South,Electronics,Desk Organizer Set,1,24,Website
+FW-10518,25-04-2026,Wei Garcia,South,Electronics,Cast Iron Skillet 12in,3,44,Marketplace
+FW-10568,24-01-2026,Lily Lee,East,Kitchen,Cast Iron Skillet 12in,1,44,Website
+FW-11077,21-01-2026,Lily Davis,Midwest,Office,Wall Shelf Set,2,42,Website
+FW-11200,04-12-2026,Sam Harris,East,Home,Electric Kettle,4,52,Marketplace
+FW-11191,11-10-2025,Priya Anderson,East,Kitchen,Laptop Stand Aluminum,2,42,Marketplace
+FW-10620,13-06-2026,Miguel Lewis,East,Electronics,Monitor Arm,1,45,Website
+FW-11154,10-02-2026,Aisha Brown,West,Kitchen,Knife Block Set,2,95,Marketplace
+FW-11134,28-05-2026,Grace Wright,East,Kitchen,Picture Frame Set,1,22,Marketplace
+FW-10651,04-05-2026,Emily Rivera,West,Office,Throw Blanket,1,35,Website
+FW-11159,20-09-2025,Paul Walker,West,Kitchen,USB-C Hub 7-Port,1,49,Social
+FW-10962,01-07-2025,Grace Green,Midwest,Kitchen,Webcam 1080p,1,59,Website
+FW-10592,01-01-2026,Ethan Lee,Midwest,Home,Glass Storage 10-Piece,1,38,Marketplace
+FW-11222,01-05-2026,James Taylor,South,Kitchen,Bluetooth Speaker Mini,3,39,Marketplace
+FW-10650,06-04-2026,Paul Hall,South,Electronics,Cable Management Kit,1,18,Website
+FW-10766,22-07-2025,Emily Baker,South,Office,LED Desk Lamp,1,32,Marketplace
+FW-10541,22-05-2026,Luis Wilson,Midwest,Kitchen,Knife Block Set,1,95,Website
+FW-10576,18-05-2026,Omar Patel,South,Home,Electric Kettle,2,52,Website
+FW-10880,17-09-2025,Jack Adams,West,Home,Whiteboard 36in,1,55,Website
+FW-10906,14-06-2026,Ethan Adams,Midwest,Electronics,French Press 34oz,1,36,Website
+FW-11110,14-03-2026,Raj Smith,East,Electronics,Area Rug 5x7,2,149,Social
+FW-11085,24-09-2025,Miguel Clark,West,Kitchen,Ergonomic Desk Chair,3,179,Marketplace
+FW-10621,25-06-2026,Lily Wilson,West,Electronics,Throw Blanket,1,35,Website
+FW-11275,21-08-2025,Carlos Moore,South,Electronics,Ceramic Table Lamp,2,48,Website
+FW-10627,30-11-2025,Dana Nguyen,East,Office,LED Desk Lamp,1,32,Marketplace
+FW-10798,18-09-2025,Beth White,East,Kitchen,Bluetooth Speaker Mini,1,39,Marketplace
+FW-11058,03-08-2025,Andre Patel,South,Kitchen,Monitor Arm,2,45,Website
+FW-11065,14-11-2025,Rosa Wright,West,Office,Cable Management Kit,2,18,Website
+FW-10516,13-01-2026,Paul Adams,South,Kitchen,Picture Frame Set,1,22,Social
+FW-10514,20-05-2026,Dana White,East,Home,Filing Cabinet,1,129,Marketplace
+FW-10504,27-02-2026,Hannah Wilson,South,Office,French Press 34oz,1,36,Marketplace
+FW-11184,06-08-2025,Miguel Brown,Midwest,Home,Ceramic Table Lamp,1,48,Social
+FW-10737,04-09-2026,Rosa Martinez,South,Home,Wireless Charging Pad,1,29,Website
+FW-10889,19-09-2025,Sofia Garcia,East,Office,Storage Ottoman,1,89,Marketplace
+FW-10887,30-11-2025,Rosa Lee,West,Electronics,Electric Kettle,1,52,Website
+FW-10768,09-03-2026,Daniel Adams,West,Office,Wireless Charging Pad,1,29,Website
+FW-10888,01-03-2026,Andre King,East,Electronics,Smart Plug 4-Pack,1,34,Website
+FW-10860,03-07-2025,Carlos Brown,South,Home,Cable Management Kit,2,18,Social
+FW-10952,27-09-2025,Priya Campbell,South,Office,Keyboard Wrist Rest,1,15,Website
+FW-10994,10-09-2025,Ken Taylor,East,Kitchen,Picture Frame Set,2,22,Marketplace
+FW-10779,07-06-2026,Daniel White,South,Home,Throw Blanket,2,35,Website
+FW-10843,25-12-2025,Daniel Harris,West,Electronics,Webcam 1080p,1,59,Website
+FW-10828,24-11-2025,Lily White,Midwest,Home,Area Rug 5x7,1,149,Marketplace
+FW-10642,27-12-2025,Victor Chen,East,Kitchen,Area Rug 5x7,3,149,Social
+FW-10643,10-06-2025,Raj Wright,West,Electronics,Cold Brew Pitcher,3,31,Social
+FW-11276,04-11-2025,Amy Lewis,East,Electronics,Electric Kettle,1,52,Website
+FW-11095,18-10-2025,Carlos King,Midwest,Electronics,Spice Rack Carousel,1,33,Marketplace
+FW-11217,30-01-2026,Hannah Baker,West,Office,Laptop Stand Aluminum,1,42,Social
+FW-11289,23-02-2026,Jack King,Midwest,Home,Laptop Stand Aluminum,1,42,Marketplace
+FW-10762,11-12-2025,Raj Lewis,South,Home,Bluetooth Speaker Mini,3,39,Website
+FW-10761,08-10-2025,Sofia Harris,West,Electronics,Glass Storage 10-Piece,3,38,Marketplace
+FW-10810,12-10-2025,Ethan White,South,Home,Smart Plug 4-Pack,2,34,Website
+FW-11185,07-09-2025,Sam Wright,West,Home,Storage Ottoman,1,89,Website
+FW-11231,25-09-2025,Priya Clark,Midwest,Kitchen,Knife Block Set,1,95,Social
+FW-11107,06-08-2026,Ethan Chen,Midwest,Kitchen,Throw Blanket,1,35,Website
+FW-10805,15-03-2026,Ethan Harris,South,Kitchen,Ceramic Table Lamp,3,48,Website
+FW-10590,04-07-2026,Rosa Wilson,West,Electronics,Picture Frame Set,2,22,Social
+FW-11199,19-06-2026,Aisha Adams,Midwest,Electronics,LED Desk Lamp,1,32,Marketplace
+FW-10853,17-11-2025,Andre Moore,West,Electronics,LED Desk Lamp,3,32,Website
+FW-10503,28-12-2025,Amy Garcia,West,Kitchen,Cast Iron Skillet 12in,1,44,Marketplace
+FW-10634,10-09-2025,Paul Rivera,East,Electronics,Area Rug 5x7,1,149,Website
+FW-10663,19-05-2026,Maria Chen,Midwest,Home,Cable Management Kit,1,18,Social
+FW-10856,12-05-2026,Grace White,South,Kitchen,Curtain Panel Pair,3,39,Website
+FW-10641,19-05-2026,Grace Anderson,Unknown,Home,Area Rug 5x7,3,149,Website
+FW-10806,10-04-2025,James Moore,East,Home,Wall Shelf Set,1,42,Website
+FW-10545,20-09-2025,Nina Nguyen,Midwest,Home,Scented Candle Trio,1,28,Website
+FW-10733,24-06-2026,Ken Chen,East,Office,Cable Management Kit,1,18,Website
+FW-10873,08-10-2025,Chloe Rivera,Midwest,Office,Knife Block Set,1,95,Website
+FW-11283,11-09-2025,Sofia Harris,South,Kitchen,Monitor Arm,1,45,Website
+FW-10552,30-09-2025,Wei Young,Midwest,Home,Laptop Stand Aluminum,2,42,Social
+FW-10722,21-07-2025,Andre Moore,South,Electronics,Cast Iron Skillet 12in,1,44,Marketplace
+FW-10786,29-11-2025,Amy Jackson,East,Home,Laptop Stand Aluminum,2,42,Website
+FW-10967,07-02-2025,Hannah Moore,West,Home,Smart Plug 4-Pack,1,34,Marketplace
+FW-11156,26-11-2025,Paul Wright,West,Home,Storage Ottoman,1,89,Website
+FW-11210,03-09-2025,Rosa Scott,South,Home,Throw Blanket,3,35,Website
+FW-10804,24-10-2025,Maria Nguyen,East,Electronics,Glass Storage 10-Piece,3,38,Website
+FW-11013,05-11-2025,Maria Taylor,Midwest,Kitchen,Storage Ottoman,1,89,Website
+FW-10727,11-05-2026,Sam Harris,West,Office,Storage Ottoman,2,89,Social
+FW-10812,03-09-2025,Luis Scott,South,Electronics,USB-C Hub 7-Port,3,49,Website
+FW-11158,11-12-2025,Hannah Hall,East,Kitchen,Ergonomic Desk Chair,2,179,Website
+FW-10669,20-12-2025,Daniel Taylor,South,Electronics,Webcam 1080p,1,59,Marketplace
+FW-11151,27-03-2026,Omar Rivera,East,Electronics,Storage Ottoman,1,89,Website
+FW-10502,04-04-2026,Miguel Martinez,South,Home,Wireless Charging Pad,1,29,Social
+FW-10681,08-05-2026,Wei Johnson,South,Home,LED Desk Lamp,3,32,Social
+FW-11232,25-11-2025,Aisha Rivera,Midwest,Kitchen,Wall Shelf Set,2,42,Website
+FW-11079,28-03-2026,Omar Walker,East,Home,Webcam 1080p,3,59,Website
+FW-10623,30-12-2025,Sam Hall,Midwest,Home,Bamboo Cutting Board,2,27,Marketplace
+FW-11009,25-12-2025,Ethan Baker,South,Electronics,Wall Shelf Set,2,42,Marketplace
+FW-11269,28-04-2026,Priya Adams,West,Office,Standing Desk Riser,1,89,Social
+FW-11273,17-08-2025,Tara Lewis,West,Electronics,Whiteboard 36in,1,55,Website
+FW-11088,16-04-2026,Raj Rivera,Midwest,Home,Standing Desk Riser,2,89,Marketplace
+FW-10613,14-07-2025,Amy White,South,Electronics,Ceramic Table Lamp,2,48,Website
+FW-10573,20-09-2025,Jack Green,Midwest,Office,Laptop Stand Aluminum,1,42,Social
+FW-10606,19-04-2026,Ken Adams,Midwest,Home,Noise-Isolating Earbuds,1,45,Marketplace
+FW-11258,02-03-2026,Rosa Lee,West,Electronics,Cast Iron Skillet 12in,1,44,Marketplace
+FW-11296,01-08-2025,Rosa Davis,West,Kitchen,LED Desk Lamp,1,32,Website
+FW-10815,25-02-2026,Luis Lewis,Midwest,Home,Standing Desk Riser,1,89,Website
+FW-10743,08-04-2026,Amy Hall,West,Office,Bluetooth Speaker Mini,2,39,Website
+FW-10538,18-04-2026,Omar White,West,Office,Ergonomic Desk Chair,1,179,Marketplace
+FW-10523,23-02-2026,Daniel Smith,Midwest,Office,Ceramic Table Lamp,2,48,Website
+FW-11230,11-07-2025,Tara Lee,Midwest,Home,Area Rug 5x7,1,149,Marketplace
+FW-10520,23-07-2025,James Lewis,Midwest,Electronics,Bamboo Cutting Board,2,27,Marketplace
+FW-10605,16-09-2025,Raj Anderson,West,Electronics,Scented Candle Trio,3,28,Website
+FW-10527,01-06-2026,Paul Taylor,East,Kitchen,Storage Ottoman,2,89,Marketplace
+FW-10905,17-04-2026,James Walker,West,Office,Monitor Arm,2,45,Website
+FW-10837,07-11-2025,Victor Brown,East,Office,Filing Cabinet,3,129,Website
+FW-10946,24-12-2025,Grace Anderson,West,Electronics,Area Rug 5x7,2,149,Marketplace
+FW-11005,01-09-2025,Sofia Jackson,South,Office,Keyboard Wrist Rest,1,15,Social
+FW-10793,25-08-2025,Jack Scott,South,Home,Keyboard Wrist Rest,2,15,Marketplace
+FW-10689,05-03-2026,Maria Chen,South,Home,Spice Rack Carousel,4,33,Website
+FW-10648,09-09-2025,Daniel Walker,East,Kitchen,Webcam 1080p,1,59,Website
+FW-10845,12-09-2025,Raj Davis,South,Home,Webcam 1080p,1,59,Website
+FW-11129,09-07-2025,Aisha Rivera,South,Home,Curtain Panel Pair,2,39,Marketplace
+FW-10571,02-03-2026,Andre Wright,West,Office,Ergonomic Desk Chair,2,179,Marketplace
+FW-10988,19-12-2025,Wei Johnson,South,Office,Glass Storage 10-Piece,1,38,Social
+FW-10640,23-03-2026,Dana Davis,South,Home,Ergonomic Desk Chair,1,179,Website
+FW-10554,08-01-2026,Andre Garcia,Unknown,Office,Keyboard Wrist Rest,2,15,Website
+FW-11193,29-11-2025,Lily Green,West,Office,French Press 34oz,2,36,Website
+FW-10692,07-12-2025,Nina Harris,Midwest,Kitchen,Scented Candle Trio,2,28,Marketplace
+FW-10993,02-09-2025,Victor Clark,East,Electronics,Wireless Charging Pad,1,29,Marketplace
+FW-11147,31-10-2025,Andre Green,South,Electronics,Glass Storage 10-Piece,2,38,Marketplace
+FW-11115,26-05-2026,Sam Brown,East,Home,Filing Cabinet,2,129,Marketplace
+FW-11060,08-08-2025,Grace Garcia,Unknown,Office,Bamboo Cutting Board,1,27,Marketplace
+FW-10687,26-03-2026,Chloe Jackson,East,Kitchen,Electric Kettle,2,52,Marketplace
+FW-10632,26-09-2025,Sofia Nguyen,South,Office,Filing Cabinet,3,129,Website
+FW-11068,07-07-2025,Lily Rivera,South,Office,Wireless Charging Pad,2,29,Marketplace
+FW-10517,21-05-2026,Wei Hall,West,Electronics,Curtain Panel Pair,1,39,Social
+FW-10580,29-06-2026,Beth Johnson,East,Kitchen,Webcam 1080p,1,59,Marketplace
+FW-10749,07-08-2025,Amy Lewis,Midwest,Home,Monitor Arm,4,45,Marketplace
+FW-10746,28-03-2026,Wei Martinez,East,Electronics,Curtain Panel Pair,2,39,Website
+FW-10881,13-05-2026,Tara Campbell,West,Kitchen,Bluetooth Speaker Mini,1,39,Social
+FW-11006,08-06-2026,Victor Clark,East,Office,Webcam 1080p,1,59,Website
+FW-11242,28-02-2026,Emily Green,East,Kitchen,Keyboard Wrist Rest,2,15,Website
+FW-10578,18-07-2025,Ken Smith,East,Kitchen,Noise-Isolating Earbuds,2,45,Social
+FW-10782,08-11-2025,Paul Johnson,Midwest,Office,Picture Frame Set,4,22,Website
+FW-11022,06-03-2026,Aisha Taylor,East,Electronics,Scented Candle Trio,1,28,Marketplace
+FW-10581,09-06-2025,Sam Smith,South,Home,Electric Kettle,3,52,Website
+FW-10841,16-07-2025,Dana Wilson,Midwest,Electronics,Wall Shelf Set,3,42,Website
+FW-10775,21-10-2025,Priya Taylor,West,Office,Storage Ottoman,1,89,Marketplace
+FW-11119,07-06-2026,Daniel White,South,Home,Noise-Isolating Earbuds,3,45,Marketplace
+FW-10876,24-12-2025,Grace Moore,West,Home,Monitor Arm,4,45,Marketplace
+FW-11012,12-03-2025,Ethan Chen,South,Electronics,Webcam 1080p,2,59,Marketplace
+FW-10712,25-03-2026,Luis Adams,Midwest,Electronics,Webcam 1080p,2,59,Marketplace
+FW-10759,30-06-2026,Chloe Smith,South,Office,Storage Ottoman,3,89,Marketplace
+FW-11103,11-09-2025,Lily Clark,South,Electronics,Picture Frame Set,1,22,Social
+FW-10604,09-12-2025,Daniel Moore,West,Home,Filing Cabinet,4,129,Social
+FW-11260,15-01-2026,Luis Wilson,West,Home,Scented Candle Trio,1,28,Social
+FW-10913,28-08-2025,Chloe Wilson,South,Kitchen,Webcam 1080p,1,59,Website
+FW-10558,06-11-2025,Miguel Scott,South,Home,Noise-Isolating Earbuds,1,45,Marketplace
+FW-10506,15-10-2025,Omar Jackson,West,Home,Filing Cabinet,1,129,Social
+FW-10945,13-06-2026,Paul Hall,Midwest,Electronics,Bluetooth Speaker Mini,2,39,Website
+FW-11280,21-05-2026,Chloe Garcia,Midwest,Electronics,French Press 34oz,2,36,Website
+FW-11259,11-10-2025,Sam Campbell,Midwest,Office,Electric Kettle,2,52,Marketplace
+FW-10818,10-02-2026,Andre Taylor,Midwest,Electronics,Keyboard Wrist Rest,1,15,Website
+FW-11282,27-10-2025,Ethan Adams,Midwest,Electronics,Cable Management Kit,3,18,Social
+FW-11078,12-04-2025,Dana Davis,East,Home,Cold Brew Pitcher,1,31,Social

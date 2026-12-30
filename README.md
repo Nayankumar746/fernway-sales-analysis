@@ -40,7 +40,7 @@ Sales export from the old system. Can you tell me which regions and products are
 
 ## Clean Dataset
 
--< href="C:\Users\nayan\Downloads\clean_fernway-sales-messy.csv">clean-dataset</a>
+-<a href="https://github.com/Nayankumar746/fernway-sales-analysis/blob/main/clean_fernway-sales-messy.csv">clean-dataset</a>
 
 ## The assumptions
 

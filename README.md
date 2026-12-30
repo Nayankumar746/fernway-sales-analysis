@@ -6,7 +6,7 @@
 
 Sales export from the old system. Can you tell me which regions and products are slipping? 
 
-## The dataset
+## Raw dataset
 
 - <a href="C:\Users\nayan\Downloads\fernway-sales-messy.csv">fernway-sales-messy</a>
   
@@ -22,7 +22,7 @@ Sales export from the old system. Can you tell me which regions and products are
 | **Quantity written as words** | Replaced "one" with 1 (**7** rows) and "two" with 2 (**2** rows). Using Find $ Replace |
 | **Category casing and spaces** |  `=PROPER(TRIM(E2))` |
 | **Region blanks** | Labelled **21** blank regions as "Unknown". Using Find $ Replace|
-| **Product spaces** | Removed extra spaces from **29** values in `clean_product` (F): `=TRIM(F2)` |
+| **Product spaces** | Removed extra spaces from **29** values in product:  `=TRIM(F2)` |
 | **Revenue** | Created `revenue` (P), quantity times price: `=G2*H2` |
 
 ### Date conversion formula
@@ -37,6 +37,10 @@ Sales export from the old system. Can you tell me which regions and products are
    DATE(RIGHT(t,4), (SEARCH(LEFT(t,3),"JanFebMarAprMayJunJulAugSepOctNovDec")+2)/3,
         MID(t,5,FIND(",",t)-5)))))
 ```
+
+## Clean Dataset
+
+-< href="C:\Users\nayan\Downloads\clean_fernway-sales-messy.csv">clean-dataset</a>
 
 ## The assumptions
 

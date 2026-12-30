@@ -8,7 +8,7 @@ Sales export from the old system. Can you tell me which regions and products are
 
 ## Raw dataset
 
-- <a href="C:\Users\nayan\Downloads\fernway-sales-messy.csv">fernway-sales-messy</a>
+- <a href="https://github.com/Nayankumar746/fernway-sales-analysis/blob/main/fernway-sales-messy.csv">fernway-sales-messy</a>
   
 
 ## Data Cleaning Steps
